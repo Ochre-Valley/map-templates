@@ -1,0 +1,373 @@
+"aa" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ab" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ac" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"ad" = (/obj/item/flashlight/flare/light,/obj/effect/wisp/prestidigitation{desc = "A small, fiery ball of light made up of mystical energy."; name = "Will-o'-the-wisp"; pixel_x = 0},/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"ae" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"af" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 1},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"ag" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ah" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ai" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/cheat_tablet/repair_all_gear{pixel_x = -11},/obj/item/cheat_tablet/repair_all_gear{pixel_x = -7},/obj/item/cheat_tablet/repair_all_gear{pixel_x = -3},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 1},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 5},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 9},/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"aj" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/cheat_tablet/full_heal{pixel_x = -11; pixel_y = 0},/obj/item/cheat_tablet/full_heal{pixel_x = -7; pixel_y = 0},/obj/item/cheat_tablet/full_heal{pixel_x = -2},/obj/item/cheat_tablet/full_heal{pixel_x = 2},/obj/item/cheat_tablet/full_heal{pixel_x = 6},/obj/item/cheat_tablet/full_heal{pixel_x = 10},/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"ak" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"al" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"am" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"an" = (/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"ao" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ap" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"aq" = (/obj/item/flashlight/flare/light,/obj/effect/wisp/prestidigitation{desc = "A small, fiery ball of light made up of mystical energy."; name = "Will-o'-the-wisp"; pixel_x = 0},/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"ar" = (/obj/item/flashlight/flare/light,/obj/effect/wisp/prestidigitation{desc = "A small, fiery ball of light made up of mystical energy."; name = "Will-o'-the-wisp"; pixel_x = 0},/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"as" = (/obj/item/flashlight/flare/light,/obj/machinery/light/rogue/lanternpost,/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 4},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"at" = (/obj/item/flashlight/flare/light,/obj/machinery/light/rogue/lanternpost{dir = 1},/obj/structure/arrow_ward/malum{max_integrity = 999999; dir = 8},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"au" = (/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"av" = (/turf/open/floor/rogue/ruinedwood/herringbone_clear,/area/rogue/indoors/eventarea/multiz)
+"aw" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"ax" = (/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"ay" = (/obj/item/flashlight/flare/light,/obj/effect/wisp/prestidigitation{desc = "A small, fiery ball of light made up of mystical energy."; name = "Will-o'-the-wisp"; pixel_x = 0},/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"az" = (/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"aA" = (/obj/item/flashlight/flare/light,/obj/structure/arrow_ward/malum{max_integrity = 999999},/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"aB" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aC" = (/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aD" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aE" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2,/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aF" = (/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aG" = (/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aH" = (/obj/effect/decal/wood/herringbone2{dir = 5},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aI" = (/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aJ" = (/obj/effect/decal/wood/herringbone2{dir = 9},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aK" = (/obj/machinery/light/rogue/torchholder/l,/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aL" = (/obj/machinery/light/rogue/torchholder/r,/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aM" = (/obj/structure/fluff/railing/wood{pixel_y = -8},/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aN" = (/obj/structure/fluff/railing/wood{pixel_y = -8},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aO" = (/obj/effect/decal/wood/herringbone2{dir = 10},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"aP" = (/turf/open/floor/rogue/tile/brownbrick/browner,/area/rogue/indoors/eventarea/multiz)
+"aQ" = (/turf/closed/wall/mineral/rogue/stone/unbreakable,/area/rogue/indoors/eventarea/multiz)
+"aR" = (/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"aS" = (/obj/machinery/light/rogue/lanternpost,/turf/open/floor/rogue/blocks,/area/rogue/indoors/eventarea/multiz)
+"aT" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/greatsword,/obj/item/rogueweapon/greatsword,/obj/item/rogueweapon/greatsword,/obj/item/rogueweapon/greatsword,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"aU" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/flail/sflail,/obj/item/rogueweapon/flail/sflail,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"aV" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/eaglebeak,/obj/item/rogueweapon/eaglebeak,/obj/item/rogueweapon/eaglebeak,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"aW" = (/obj/machinery/light/rogue/campfire/fireplace,/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"aX" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/halberd,/obj/item/rogueweapon/halberd,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"aY" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/spear/billhook,/obj/item/rogueweapon/spear/billhook,/obj/item/rogueweapon/spear/billhook,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"aZ" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/falx,/obj/item/rogueweapon/sword/falx,/obj/item/rogueweapon/sword/falx,/obj/item/rogueweapon/sword/falx,/obj/item/rogueweapon/sword/falx,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"ba" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/huntingknife/idagger,/obj/item/rogueweapon/huntingknife/idagger,/obj/item/rogueweapon/huntingknife/idagger,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bb" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},obj/item/rogueweapon/huntingknife/combat/silver,obj/item/rogueweapon/huntingknife/combat/silver,obj/item/rogueweapon/huntingknife/combat/silver,obj/item/rogueweapon/huntingknife/combat/silver,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bc" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/huntingknife/idagger/steel,/obj/item/rogueweapon/huntingknife/idagger/steel,/obj/item/rogueweapon/huntingknife/idagger/steel,/obj/item/rogueweapon/huntingknife/idagger/steel,/obj/item/rogueweapon/huntingknife/idagger/steel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bd" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/short/gladius,/obj/item/rogueweapon/sword/short/gladius,/obj/item/rogueweapon/sword/short/gladius,/obj/item/rogueweapon/sword/short/gladius,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"be" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/pick,/obj/item/rogueweapon/pick,/obj/item/rogueweapon/pick,/obj/item/rogueweapon/pick,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bf" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/shovel,/obj/item/rogueweapon/shovel,/obj/item/rogueweapon/shovel,/obj/item/rogueweapon/shovel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bg" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/shield/tower,/obj/item/rogueweapon/shield/tower,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bh" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/cutlass,/obj/item/rogueweapon/sword/cutlass,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bi" = (obj/item/cheat_tablet/full_heal,/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace/cudgel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bj" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"bk" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/turf/open/floor/rogue/blocks,/area/rogue/indoors/eventarea/multiz)
+"bl" = (/turf/open/floor/rogue/blocks,/area/rogue/indoors/eventarea/multiz)
+"bm" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/blocks,/area/rogue/indoors/eventarea/multiz)
+"bn" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace/steel,/obj/item/rogueweapon/mace/steel,/obj/item/rogueweapon/mace/steel,/obj/item/rogueweapon/mace/steel,/obj/item/rogueweapon/mace/steel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bo" = (/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bp" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"bq" = (/obj/structure/chair/stool/rogue,/turf/open/floor/rogue/tile/brownbrick/browner,/area/rogue/indoors/eventarea/multiz)
+"br" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bs" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace/goden,/obj/item/rogueweapon/mace/goden,/obj/item/rogueweapon/mace/goden,/obj/item/rogueweapon/mace/goden,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bt" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/leather/studded,/obj/item/clothing/suit/roguetown/armor/leather/studded,/obj/item/clothing/suit/roguetown/armor/leather/studded,/obj/item/clothing/suit/roguetown/armor/leather,/obj/item/clothing/suit/roguetown/armor/leather,/obj/item/clothing/suit/roguetown/armor/leather,/obj/item/clothing/suit/roguetown/armor/leather/heavy,/obj/item/clothing/suit/roguetown/armor/leather/heavy,/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat,/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bu" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/plate,/obj/item/clothing/suit/roguetown/armor/plate,/obj/item/clothing/suit/roguetown/armor/plate,/obj/item/clothing/suit/roguetown/armor/plate,/obj/item/clothing/suit/roguetown/armor/plate/cuirass/fluted,/obj/item/clothing/suit/roguetown/armor/plate/cuirass/fluted,/obj/item/clothing/suit/roguetown/armor/plate/cuirass/fluted,/obj/item/clothing/suit/roguetown/armor/plate/cuirass/fluted,/obj/item/clothing/suit/roguetown/armor/plate/full/fluted,/obj/item/clothing/suit/roguetown/armor/plate/full/fluted,/obj/item/clothing/suit/roguetown/armor/plate/full/fluted,/obj/item/clothing/suit/roguetown/armor/plate/full/fluted,/obj/item/clothing/suit/roguetown/armor/plate/full,/obj/item/clothing/suit/roguetown/armor/plate/full,/obj/item/clothing/suit/roguetown/armor/plate/full,/obj/item/clothing/suit/roguetown/armor/plate/full,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bv" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/gambeson,/obj/item/clothing/suit/roguetown/armor/gambeson,/obj/item/clothing/suit/roguetown/armor/gambeson,/obj/item/clothing/suit/roguetown/armor/gambeson,/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bw" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk,/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk,/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk,/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk,/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk,/obj/item/clothing/suit/roguetown/armor/chainmail,/obj/item/clothing/suit/roguetown/armor/chainmail,/obj/item/clothing/suit/roguetown/armor/chainmail,/obj/item/clothing/suit/roguetown/armor/chainmail,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bx" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/chainmail/iron,/obj/item/clothing/suit/roguetown/armor/chainmail/iron,/obj/item/clothing/suit/roguetown/armor/chainmail/iron,/obj/item/clothing/suit/roguetown/armor/chainmail/iron,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"by" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/suit/roguetown/armor/armordress,/obj/item/clothing/suit/roguetown/armor/armordress/alt,/obj/item/clothing/suit/roguetown/armor/armordress,/obj/item/clothing/suit/roguetown/armor/armordress,/obj/item/clothing/suit/roguetown/armor/armordress,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bz" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/mask/rogue/facemask,/obj/item/clothing/mask/rogue/facemask,/obj/item/clothing/mask/rogue/facemask,/obj/item/clothing/mask/rogue/facemask,/obj/item/clothing/mask/rogue/facemask,/obj/item/clothing/mask/rogue/facemask,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bA" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/mask/rogue/facemask/steel,/obj/item/clothing/mask/rogue/facemask/steel,/obj/item/clothing/mask/rogue/facemask/steel,/obj/item/clothing/mask/rogue/facemask/steel,/obj/item/clothing/mask/rogue/facemask/steel,/obj/item/clothing/mask/rogue/facemask/steel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bB" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/head/roguetown/helmet/heavy/crusader,/obj/item/clothing/head/roguetown/helmet/heavy/crusader/t,/obj/item/clothing/head/roguetown/helmet/heavy/crusader/t,/obj/item/clothing/head/roguetown/helmet/heavy/crusader/t,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bC" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/head/roguetown/helmet/sallet,/obj/item/clothing/head/roguetown/helmet/sallet,/obj/item/clothing/head/roguetown/helmet/sallet,/obj/item/clothing/head/roguetown/helmet/sallet,/obj/item/clothing/head/roguetown/helmet/sallet,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bD" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/head/roguetown/helmet/sallet/visored,/obj/item/clothing/head/roguetown/helmet/sallet/visored,/obj/item/clothing/head/roguetown/helmet/sallet/visored,/obj/item/clothing/head/roguetown/helmet/sallet/visored,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bE" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/head/roguetown/helmet/leather,/obj/item/clothing/head/roguetown/helmet/leather,/obj/item/clothing/head/roguetown/helmet/leather/advanced,/obj/item/clothing/head/roguetown/helmet/leather/advanced,/obj/item/clothing/head/roguetown/helmet/leather/advanced,/obj/item/clothing/head/roguetown/helmet/leather/advanced,/obj/item/clothing/head/roguetown/helmet/leather,/obj/item/clothing/head/roguetown/helmet/leather,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bF" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/head/roguetown/helmet,/obj/item/clothing/head/roguetown/helmet,/obj/item/clothing/head/roguetown/helmet,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bG" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/neck/roguetown/chaincoif,/obj/item/clothing/neck/roguetown/chaincoif,/obj/item/clothing/neck/roguetown/chaincoif,/obj/item/clothing/neck/roguetown/chaincoif,/obj/item/clothing/neck/roguetown/chaincoif,/obj/item/clothing/neck/roguetown/chaincoif,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bH" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace/goden/steel,/obj/item/rogueweapon/mace/goden/steel,/obj/item/rogueweapon/mace/goden/steel,/obj/item/rogueweapon/mace/goden/steel,/obj/item/rogueweapon/mace/goden/steel,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bI" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/stoneaxe,/obj/item/rogueweapon/stoneaxe,/obj/item/rogueweapon/stoneaxe,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bJ" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/stoneaxe/woodcut,/obj/item/rogueweapon/stoneaxe/woodcut,/obj/item/rogueweapon/stoneaxe/woodcut,/obj/item/rogueweapon/stoneaxe/woodcut,/obj/item/rogueweapon/stoneaxe/woodcut,/obj/item/rogueweapon/stoneaxe/woodcut,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bK" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/stoneaxe/battle,/obj/item/rogueweapon/stoneaxe/battle,/obj/item/rogueweapon/stoneaxe/battle,/obj/item/rogueweapon/stoneaxe/battle,/obj/item/rogueweapon/stoneaxe/battle,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bM" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/halberd/glaive,/obj/item/rogueweapon/halberd/glaive,/obj/item/rogueweapon/halberd/glaive,/obj/item/rogueweapon/halberd/glaive,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bN" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/shield/tower/metal,/obj/item/rogueweapon/shield/tower/metal,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bO" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/shield/wood,/obj/item/rogueweapon/shield/wood,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bP" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bQ" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/shoes/roguetown/boots/armor,/obj/item/clothing/shoes/roguetown/boots/armor,/obj/item/clothing/shoes/roguetown/boots/armor,/obj/item/clothing/shoes/roguetown/boots/armor,/obj/item/clothing/shoes/roguetown/boots/armor,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bR" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/shoes/roguetown/boots,/obj/item/clothing/shoes/roguetown/boots,/obj/item/clothing/shoes/roguetown/boots,/obj/item/clothing/shoes/roguetown/boots,/obj/item/clothing/shoes/roguetown/boots,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bS" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/under/roguetown/tights,/obj/item/clothing/under/roguetown/tights,/obj/item/clothing/under/roguetown/tights,/obj/item/clothing/under/roguetown/tights,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bT" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/under/roguetown/heavy_leather_pants,/obj/item/clothing/under/roguetown/heavy_leather_pants,/obj/item/clothing/under/roguetown/heavy_leather_pants,/obj/item/clothing/under/roguetown/heavy_leather_pants,/obj/item/clothing/under/roguetown/heavy_leather_pants,/obj/item/clothing/under/roguetown/heavy_leather_pants,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bU" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/under/roguetown/chainlegs,/obj/item/clothing/under/roguetown/chainlegs,/obj/item/clothing/under/roguetown/chainlegs,/obj/item/clothing/under/roguetown/chainlegs,/obj/item/clothing/under/roguetown/chainlegs,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bV" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/wrists/roguetown/bracers,/obj/item/clothing/wrists/roguetown/bracers,/obj/item/clothing/wrists/roguetown/bracers,/obj/item/clothing/wrists/roguetown/bracers/leather,/obj/item/clothing/wrists/roguetown/bracers/leather,/obj/item/clothing/wrists/roguetown/bracers/leather,/obj/item/clothing/wrists/roguetown/bracers,/obj/item/clothing/wrists/roguetown/bracers,/obj/item/clothing/wrists/roguetown/bracers/leather/heavy,/obj/item/clothing/wrists/roguetown/bracers/leather/heavy,/obj/item/clothing/wrists/roguetown/bracers/leather/heavy,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bW" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/clothing/gloves/roguetown/chain,/obj/item/clothing/gloves/roguetown/chain,/obj/item/clothing/gloves/roguetown/chain,/obj/item/clothing/gloves/roguetown/chain,/obj/item/clothing/gloves/roguetown/chain,/obj/item/clothing/gloves/roguetown/chain,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bX" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/sabre,/obj/item/rogueweapon/sword/sabre,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"bY" = (/obj/structure/stairs{dir = 2},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"bZ" = (/obj/structure/stairs{dir = 2},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"ca" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/greatsword/zwei,/obj/item/rogueweapon/greatsword/zwei,/obj/item/rogueweapon/greatsword/zwei,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cb" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/flail,/obj/item/rogueweapon/flail,/obj/item/rogueweapon/flail,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cc" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/eaglebeak/lucerne,/obj/item/rogueweapon/eaglebeak/lucerne,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cd" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/halberd/bardiche,/obj/item/rogueweapon/halberd/bardiche,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"ce" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/spear,/obj/item/rogueweapon/spear,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cf" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/long/exe,/obj/item/rogueweapon/sword/long/exe,/obj/item/rogueweapon/sword/long/exe,/obj/item/rogueweapon/sword/long/exe,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cg" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/long,/obj/item/rogueweapon/sword/long,/obj/item/rogueweapon/sword/long,/obj/item/rogueweapon/sword/long,/obj/item/rogueweapon/sword/long,/obj/item/rogueweapon/sword/long,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"ch" = (/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors/town)
+"ci" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/iron,/obj/item/rogueweapon/sword/iron,/obj/item/rogueweapon/sword/iron,/obj/item/rogueweapon/sword/iron,/obj/item/rogueweapon/sword/iron,/obj/item/rogueweapon/sword/iron,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cj" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/decorated,/obj/item/rogueweapon/sword/decorated,/obj/item/rogueweapon/sword/decorated,/obj/item/rogueweapon/sword/decorated,/obj/item/rogueweapon/sword/decorated,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"ck" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword,/obj/item/rogueweapon/sword,/obj/item/rogueweapon/sword,/obj/item/rogueweapon/sword,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cl" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/sword/rapier,/obj/item/rogueweapon/sword/rapier/dec,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cm" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace/woodclub,/obj/item/rogueweapon/mace/woodclub,/obj/item/rogueweapon/mace/woodclub,/obj/item/rogueweapon/mace/woodclub,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"cn" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/mace,/obj/item/rogueweapon/mace,/obj/item/rogueweapon/mace,/turf/open/floor/rogue/cobble,/area/rogue/indoors/eventarea/multiz)
+"co" = (/obj/machinery/light/rogue/lanternpost,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cp" = (/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cq" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cr" = (/obj/machinery/gear_painter,/turf/open/floor/rogue/blocks,/area/rogue/indoors/eventarea/multiz)
+"cs" = (/obj/structure/fluff/ravox/challenger,/turf/closed/wall/mineral/rogue/stone/unbreakable{opacity = 0},/area/rogue/indoors/eventarea/multiz)
+"ct" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/structure/table/church/m,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cu" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/structure/table/church/end,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cv" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/structure/chair/stool/rogue,/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"cw" = (/obj/structure/fluff/grindwheel,/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"cx" = (/turf/open/floor/rogue/tile/masonic/inverted,/area/rogue/indoors/eventarea/multiz)
+"cy" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/structure/table/church,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cz" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/structure/table/church/m,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cA" = (/obj/structure/fluff/ravox/challenged,/turf/closed/wall/mineral/rogue/stone/unbreakable{opacity = 0},/area/rogue/indoors/eventarea/multiz)
+"cB" = (/turf/open/water/river/flow/east,/area/rogue/indoors/eventarea/multiz)
+"cC" = (/turf/open/water/river/flow/north,/area/rogue/indoors/eventarea/multiz)
+"cD" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/structure/table/church/m/alt,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cE" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/tile/masonic/spiral,/area/rogue/indoors/eventarea/multiz)
+"cF" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/structure/table/church/m/alt,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cG" = (/turf/open/water/river/flow/west,/area/rogue/indoors/eventarea/multiz)
+"cH" = (/obj/machinery/light/rogue/lanternpost,/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"cI" = (/turf/open/water/river/flow,/area/rogue/indoors/eventarea/multiz)
+"cJ" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/structure/table/church/alt,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cK" = (/obj/machinery/light/rogue/campfire/fireplace,/turf/open/floor/rogue/tile/masonic/inverted,/area/rogue/indoors/eventarea/multiz)
+"cL" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"cM" = (/turf/open/floor/rogue/carpet/lord/center,/area/rogue/indoors/eventarea/multiz)
+"cN" = (/turf/closed/wall/mineral/rogue/stone/unbreakable{opacity = 0},/area/rogue/indoors/eventarea/multiz)
+"cO" = (/obj/structure/far_travel,/turf/open/floor/rogue/carpet/lord/center,/area/rogue/indoors/eventarea/multiz)
+"cP" = (/obj/structure/roguemachine/goldface{bypass_tax = 1; budget = 100000},/turf/closed/wall/mineral/rogue/stone/unbreakable{opacity = 0},/area/rogue/indoors/eventarea/multiz)
+"cQ" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/item/reagent_containers/food/snacks/rogue/handpie/meat,/obj/structure/table/church/end/alt/north,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cR" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/structure/table/church/m/alt,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cS" = (/obj/structure/fluff/sign{desc = "The GOLDFACE terminals are pre-loaded with coin - vend what you need! Do not withdraw the coins or you will be forced to put it all back in by hand."; name = "GOLDFACE WARNING"},/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cT" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/item/reagent_containers/food/snacks/rogue/handpie/fish,/obj/structure/table/church/m/alt,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cU" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/structure/table/church/m,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/obj/item/reagent_containers/food/snacks/rogue/handpie/berry,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cV" = (/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/item/reagent_containers/food/snacks/rogue/handpie/apple,/obj/structure/table/church/m,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/obj/item/reagent_containers/food/snacks/rogue/handpie/cabbage,/turf/open/floor/rogue/tile/masonic/single,/area/rogue/indoors/eventarea/multiz)
+"cW" = (/obj/effect/decal/wood/herringbone2{dir = 6},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"cX" = (/obj/structure/chair/stool/rogue,/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"cY" = (/obj/structure/fluff/signage{dir = 1; desc = "ARENA ONE - OUTDOORS AREA"; name = "ARENA ONE - OUTDOORS AREA"; density = 0},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"cZ" = (/obj/structure/fluff/sign{desc = "ARENA TWO - NEUTRAL AREA"; chat_color_name = "ARENA TWO - NEUTRAL AREA"; name = "ARENA TWO - NEUTRAL AREA"},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"da" = (/obj/structure/chair/stool/rogue,/obj/structure/chair/stool/rogue,/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"db" = (/obj/structure/fluff/signage{dir = 4; desc = "ARENA THREE - TOWN AREA"; name = "ARENA THREE - TOWN AREA"; density = 0},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"dc" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"dd" = (/obj/structure/stairs{dir = 1},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"de" = (/obj/item/flashlight/flare/light,/obj/effect/wisp/prestidigitation{desc = "A small, fiery ball of light made up of mystical energy."; name = "Will-o'-the-wisp"; pixel_x = 0},/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"df" = (/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"dg" = (/obj/structure/stairs{dir = 1},/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"dh" = (/turf/open/floor/rogue/concrete/bronze,/area/rogue/indoors/eventarea/multiz)
+"di" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/concrete,/area/rogue/indoors/eventarea/multiz)
+"dk" = (/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dl" = (/obj/effect/decal/wood/herringbone2{dir = 10},/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dm" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dn" = (/obj/structure/stairs{dir = 2},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"do" = (/obj/structure/stairs{dir = 2},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dp" = (/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"dq" = (/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"ds" = (/obj/structure/bars/grille{max_integrity = 2000; redstone_id = "arenagrilles"},/obj/effect/decal/edge{color = "#3f3f3f"; dir = 1},/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"dt" = (/obj/structure/fluff/railing/wood{pixel_y = -8},/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"du" = (/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/obj/structure/fluff/railing/wood{pixel_y = -8},/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"dv" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dx" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/obj/structure/fluff/railing/wood{pixel_y = -8},/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"dy" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dz" = (/turf/closed/basic,/area/rogue/indoors/eventarea/multiz)
+"dA" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dB" = (/obj/structure/stairs{dir = 1},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dC" = (/obj/structure/stairs{dir = 1},/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dD" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dE" = (/obj/machinery/light/rogue/torchholder/l,/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dG" = (/obj/machinery/light/rogue/chand,/turf/open/transparent/openspace,/area/rogue/indoors/eventarea/multiz)
+"dH" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2{dir = 6},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dI" = (/obj/structure/fluff/railing/wood,/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dJ" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2{dir = 1},/obj/effect/decal/wood/herringbone2{dir = 8},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dK" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dL" = (/obj/machinery/light/rogue/firebowl/stump,/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dM" = (/obj/item/flashlight/flare/light,/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dN" = (/obj/machinery/light/rogue/torchholder/r,/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"dO" = (/turf/open/floor/rogue/dirt/road,/area/rogue/indoors/eventarea/multiz)
+"dP" = (/obj/machinery/light/rogue/lanternpost,/obj/item/flashlight/flare/light,/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"dQ" = (/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dR" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/dirt/road,/area/rogue/indoors/eventarea/multiz)
+"dS" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dT" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/cheat_tablet/full_heal{pixel_x = -4; pixel_y = 12},/obj/item/cheat_tablet/full_heal{pixel_x = -4; pixel_y = 7},/obj/item/cheat_tablet/full_heal{pixel_x = -4; pixel_y = 2},/obj/item/cheat_tablet/full_heal{pixel_x = -4; pixel_y = -3},/obj/item/cheat_tablet/full_heal{pixel_x = -4; pixel_y = -8},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 10; pixel_y = 11},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 10; pixel_y = 6},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 10; pixel_y = 1},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 10; pixel_y = -4},/obj/item/cheat_tablet/repair_all_gear{pixel_x = 10; pixel_y = -9},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"dU" = (/obj/effect/decal/cobbleedge{dir = 8},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dV" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"dW" = (/obj/effect/decal/cobbleedge{dir = 5},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dX" = (/obj/effect/decal/cobbleedge{dir = 2},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dY" = (/obj/effect/decal/cobbleedge{dir = 6},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"dZ" = (/obj/effect/decal/cobbleedge{dir = 10},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"ea" = (/obj/effect/decal/cobbleedge{dir = 4},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"eb" = (/obj/effect/decal/cobbleedge{dir = 9},/turf/open/floor/rogue/cobble/mossy,/area/rogue/indoors/eventarea/multiz)
+"ed" = (/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2{dir = 1},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"ee" = (/obj/structure/chair/stool/rogue,/obj/structure/fluff/railing/wood/east{pixel_x = 10},/turf/open/floor/rogue/tile/brownbrick,/area/rogue/indoors/eventarea/multiz)
+"ef" = (/obj/structure/chair/stool/rogue,/obj/structure/fluff/railing/wood/east{pixel_x = 10},/turf/open/floor/rogue/tile/brownbrick/browner,/area/rogue/indoors/eventarea/multiz)
+"eg" = (/turf/open/floor/rogue/cobblerock/no_smooth,/area/rogue/outdoors)
+"eh" = (/turf/open/floor/rogue/grass,/area/rogue/outdoors/town)
+"ej" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"ek" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"el" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2{dir = 10},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"em" = (/obj/structure/chair/stool/rogue,/obj/effect/decal/wood/herringbone2{dir = 4},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"en" = (/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"eo" = (/obj/effect/decal/wood/herringbone2{dir = 8},/obj/structure/fluff/railing/wood{pixel_y = -10},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"ep" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/structure/fluff/railing/wood{pixel_y = -10},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"eq" = (/obj/structure/fluff/railing/wood{dir = 8; pixel_x = -10},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"er" = (/obj/effect/decal/wood/herringbone2{dir = 4},/obj/effect/decal/wood/herringbone2{dir = 8},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 13},/obj/effect/decal/wood/herringbone2,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"es" = (/turf/open/floor/rogue/dirt/road,/area/rogue/outdoors/town)
+"et" = (/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors)
+"eu" = (/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors)
+"ev" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors)
+"ew" = (/obj/structure/stairs{dir = 8},/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors)
+"ex" = (/obj/structure/stairs{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors)
+"ey" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors)
+"ez" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/dirt/road,/area/rogue/outdoors/town)
+"eA" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/grass,/area/rogue/outdoors/town)
+"eB" = (/turf/open/floor/rogue/naturalstone,/area/rogue/outdoors/town)
+"eC" = (/obj/structure/stairs,/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors)
+"eD" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/cobblerock/no_smooth,/area/rogue/outdoors)
+"eE" = (/obj/structure/stairs,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors)
+"eF" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/naturalstone,/area/rogue/outdoors/town)
+"eG" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors)
+"eH" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors)
+"eI" = (/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors)
+"eJ" = (/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors)
+"eK" = (/obj/structure/stairs{dir = 8},/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors)
+"eL" = (/obj/structure/stairs{dir = 4},/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors)
+"eM" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors)
+"eN" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors)
+"eO" = (/obj/effect/decal/wood/herringbone2,/obj/effect/decal/wood/herringbone2{dir = 9},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"eP" = (/obj/effect/decal/wood/herringbone2{dir = 8},/obj/effect/decal/wood/herringbone2,/obj/effect/decal/wood/herringbone2{dir = 5},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"eQ" = (/obj/effect/decal/wood/herringbone2{dir = 5},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"eR" = (/obj/effect/decal/wood/herringbone2{dir = 8},/obj/structure/fluff/railing/wood{dir = 4; layer = 2.8; pixel_x = 8},/obj/effect/decal/wood/herringbone2{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/indoors/eventarea/multiz)
+"fi" = (/turf/closed/wall/mineral/rogue/stone/unbreakable{opacity = 0},/area/rogue/indoors/town/church)
+"fF" = (/obj/structure/bed/rogue/inn{dir = 1},/turf/open/floor/rogue/churchbrick,/area/rogue/indoors/town/church)
+"iP" = (/obj/structure/stairs{dir = 8},/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors/town)
+"js" = (/obj/structure/stairs,/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors/town)
+"ks" = (/obj/machinery/light/rogue/lanternpost,/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"kL" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/obj/item/needle/bronze,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"kW" = (/turf/open/floor/rogue/dirt/road,/area/rogue/outdoors)
+"mb" = (/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"ml" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/dirt/road,/area/rogue/outdoors)
+"nf" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors/town)
+"nM" = (/turf/open/floor/rogue/grass,/area/rogue/outdoors)
+"oc" = (/turf/open/floor/rogue/churchbrick,/area/rogue/indoors/town/church)
+"oP" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"oX" = (/turf/open/floor/rogue/cobblerock/no_smooth,/area/rogue/outdoors/town)
+"pD" = (/obj/structure/stairs{dir = 4},/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors/town)
+"qF" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors/town)
+"ru" = (/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors/town)
+"rH" = (/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"sr" = (/obj/structure/well,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"st" = (/obj/structure/bed/rogue/inn,/turf/open/floor/rogue/churchbrick,/area/rogue/indoors/town/church)
+"tN" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors/town)
+"uM" = (/obj/machinery/light/rogue/lanternpost{dir = 1},/obj/item/flashlight/flare/light,/turf/open/floor/rogue/concrete,/area/rogue/outdoors/town)
+"xO" = (/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors/town)
+"yr" = (/obj/item/roguebin/water,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"yt" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/rogueweapon/hammer/steel,/obj/item/rogueweapon/hammer/steel,/obj/item/rogueweapon/hammer/steel,/obj/item/rogueweapon/hammer/steel,/obj/item/rogueweapon/hammer/steel,/obj/item/rogueweapon/hammer/steel,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"zd" = (/obj/machinery/light/rogue/campfire/fireplace,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"zE" = (/obj/machinery/anvil,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"zG" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/naturalstone,/area/rogue/outdoors)
+"DO" = (/obj/structure/stairs{dir = 8},/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors/town)
+"Fi" = (/obj/structure/fluff/psycross,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"Hh" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/grass,/area/rogue/outdoors)
+"HI" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/ruinedwood,/area/rogue/outdoors/town)
+"Je" = (/obj/item/reagent_containers/glass/bucket,/obj/item/reagent_containers/glass/bucket,/obj/item/reagent_containers/glass/bucket,/obj/item/reagent_containers/glass/bucket,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"Jr" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/churchrough,/area/rogue/indoors/town/church)
+"Na" = (/obj/structure/stairs,/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors/town)
+"Ou" = (/obj/structure/table/wood{dir = 10; icon_state = "tablewood2"},/obj/item/storage/belt/rogue/surgery_bag/full,/obj/item/storage/belt/rogue/surgery_bag/full,/turf/open/floor/rogue/churchmarble,/area/rogue/indoors/town/church)
+"Pe" = (/turf/open/floor/rogue/ruinedwood/herringbone,/area/rogue/outdoors/town)
+"Pv" = (/obj/item/flashlight/flare/light,/obj/machinery/light/rogue/firebowl/stump,/turf/open/floor/rogue/concrete,/area/rogue/outdoors)
+"UX" = (/obj/structure/stairs{dir = 1},/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors/town)
+"Vb" = (/turf/open/floor/rogue/naturalstone,/area/rogue/outdoors)
+"Vd" = (/obj/structure/stairs{dir = 4},/turf/open/floor/rogue/blocks/newstone/alt,/area/rogue/outdoors/town)
+"ZJ" = (/obj/item/flashlight/flare/light,/turf/open/floor/rogue/wood/herringbone,/area/rogue/outdoors/town)
+
+(1,1,1) = {"
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQ
+aQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQ
+aQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQ
+aQaRaRaRPvauauauauauauawauauauauauauPvaRaRaRdeaxaxaxaxaxaxayaxaxaxaxaxaxdeaRaRaRdPazazazazazazaAazazazazazazuMaRaRaRaQ
+aQaRaRaRagnMnMnMnMnMnMkWnMnMnMnMnMnMahaRcNaRakdhdhdhdhdhdhdhdhdhdhdhdhdhalaRcNaRamoXoXoXoXoXoXoXoXoXoXoXoXoXanaRaRaRaQ
+aQaRaRcXagnMVbVbnMnMnMkWkWnMnMnMnMnMahcXcNcXakdhdfdfdhdfdfdhdfdfdhdfdfdhalcXcNcXamoXrurururuoXoXoXchchchchoXancXaRaRaQ
+aQaRaRcXagnMVbzGnMnMkWkWkWkWnMHhnMnMahcXcNcXakdhdfdidhdfdfdhdfdfdhdidfdhalcXcNcXamoXrunfruruiPoXVdchchqFchoXancXaRaRaQ
+aQaRaRcXagnMVbnMnMkWkWkWnMnMnMnMnMnMahcXcNcXakdhdhdhdhdhdhdhdhdhdhdhdhdhalcXcNcXamoXrurururuiPoXVdchchchchoXancXaRaRaQ
+aQaRaRcXagnMnMnMnMkWnMnMnMnMnMnMnMnMahcXcNcXakdhdfdfdhdfdfdhdfdfdhdfdfdhalcXcNcXamoXrurururuoXoXoXchchchchoXancXaRaRaQ
+aQaRaRaRagnMnMnMnMnMnMnMnMnMnMVbVbnMahaRcNaRakdhdfdfdhdfdfdhdfdfdhdfdfdhalaRcNaRamoXoXHIHIoXoXoXoXoXUXUXoXoXanaRaRaRaQ
+aQaRaRaRaonMVbVbVbVbVbVbnMnMVbVbVbnMapaRaRaRaqdhdhdhdhdhdhdhdhdhdhdhdhdharaRaRaRasoXoXoXoXoXoXoXoXoXoXoXoXoXataRaRaRaQ
+aQaRaRaRagnMnMnMVbVbVbnMnMnMVbVbnMnMahaRcNaRakdhdfdfdhdfdfdhdfdfdhdfdfdhalaRcNaRamoXoXjsjsoXoXoXoXoXNaNaoXoXanaRaRaRaQ
+aQaRaRcXagnMnMnMnMnMnMnMnMnMVbnMnMnMahcXcNcXakdhdfdfdhdfdfdhdfdfdhdfdfdhalcXcNcXamoXxOxOxOxOoXoXoXPePePePeoXancXaRaRaQ
+aQaRaRcXagnMnMkWkWkWkWkWnMnMnMnMnMnMahcXcNcXakdhdhdhdhdhdhdhdhdhdhdhdhdhalcXcNcXamoXxOxOxOxODOoXpDPePePePeoXancXaRaRaQ
+aQaRaRcXagnMkWmlkWnMnMkWkWnMnMHhnMnMahcXcNcXakdhdfdidhdfdfdhdfdfdhdidfdhalcXcNcXamoXxOZJxOxODOoXpDPePetNPeoXancXaRaRaQ
+aQaRaRcXagnMkWkWnMnMnMnMkWkWkWkWnMnMahcXcNcXakdhdfdfdhdfdfdhdfdfdhdfdfdhalcXcNcXamoXxOxOxOxOoXoXoXPePePePeoXancXaRaRaQ
+aQaQaQaRagnMkWnMnMnMnMnMnMnMkWkWkWnMahaRaQaRakdhdhdhdhdhdhdhdhdhdhdhdhdhalaRcNaRamoXoXoXoXoXoXoXoXoXoXoXoXoXanaRaQaQaQ
+aQdcddaRPvaaaaaaaaaaaaabaaaaaaaaaaaaPvaRdcaRdeacacacacacacadacacacacacacdeaRdcaRdPaeaeaeaeaeaeafaeaeaeaeaeaeuMaRdgdcaQ
+aQaRaRaRaRaRcXcXcXcXaRaRaRcXcXcXcXaRaRcYaRaRaRaRcXcXcXcXaRcZaRdacXcXcXaRaRaRaRdbaRaRcXcXcXcXaRaRaRcXcXcXcXaRaRaRaRaRaQ
+aQaRaRaRaRcNcNcNcNcNcNaRcNcNcNcNcNcNaRaRaRaRaRcNcNcNcNcNcNaRcNcNcNcNcNcNaRaRaRaRaRcNcNcNcNcNcNaRcNcNcNcNcNcNaRaRaRaRaQ
+aQcHaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRcLaQ
+aQcMcMaRkscwmbmbmbJrmbmbmbmbmbmbJrmbmbmbbpaRaRaRaRaRaRcocpcpcpcqaRaRaRaRaRaRksmbmbmbJrmbmbmbmbmbJrmbmbmbmbcwbpaRcMcMaQ
+aQcOcMaRajkLrHocrHrHrHfFrHFirHstrHrHrHrHmbaRaRaRcAcUcucpcxcxcxcpcycVcsaRaRaRmbrHrHrHrHfFrHFirHstrHrHrHocrHkLajaRcMcOaQ
+aQcOcMaRaiytocococrHocfFocfiocstocrHJerHmbaRaRaRcRcEcpcpcpcScpcpcpcEcTaRaRaRmbrHJerHocfFocfiocstocrHocococytaiaRcMcOaQ
+aQcOcMaRmbrHocococrHocfFoczdocstocrHsryrmbaRaRcpcQcpcpcxcxcxcxcxcpcpcQcpaRaRmbyrsrrHocfFoczdocstocrHocococrHmbaRcMcOaQ
+aQcOcMaRmbzErHocrHrHrHfFrHrHrHstrHrHOuyrmbaRaRcpcpcxcpcxcPcPcPcxcpcxcpcpaRaRmbyrOurHrHfFrHrHrHstrHrHrHocrHzEmbaRcMcOaQ
+aQcMcMaRksmbmbmbmbJrmbmbmbmbmbmbJrmboPmbbpaRaRcpcpcxcpcxcscNcAcxcpcxcpcpaRaRksmboPmbJrmbmbmbmbmbJrmbmbmbmbmbbpaRcMcMaQ
+aQcHaRaRaRaRblblblblblblcIcGblblblblblaRaRaRaRcpcJcpcpcxcxcKcxcxcpcpcJcpaRaRaRaRblblblblblcBcIblblblblblblaRaRaRaRcLaQ
+aQaRaRaRaRaRblblblblblblcBcCblblblblblaRaRaRaRaRcDcEcpcpcpcpcpcpcpcEcFaRaRaRaRaRblblblblblcCcGblblblblblblaRaRaRaRaRaQ
+aQaRaRaRblblcrblblblblblblblblblblblblblblaRaRaRcsctcucpcxcxcxcpcyczcAaRaRaRblblblblblblblblblblblblblblcrblblaRaRaRaQ
+aQbYbZaRaScacbcccdcecfcgcicjckboboclcmcnbkaRaRaRaRaRaRcocpcpcpcqaRaRaRaRaRaRaScacbcccdcecfcgcicjckboboclcmcnbkaRbYbZaQ
+aQaQaQaRblbobobobrbobobobobobrbobobobrbXblblblbmblblbmblblbmblblbmblblbmblblblbobobobrbobobobobobrbobobobrbXblaRaQaQaQ
+aQaRaRaRblbobobobobobobobobobobobobobobobobobobQbRbSbTbUbobobobobVbWboboboboboboboboboboboboboboboboboboboboblaRaRaRaQ
+aQaRaRaRblbHbobobIbJbKbMbNbObobobobPbobobobobobobobobobobobobobobobobobobobobobobobobIbJbKbMbNbObobobobPbobHblaRaRaRaQ
+aQaRaRaRblboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboblaRaRaRaQ
+aQaRaRaRblbnbobobrbobobobobobrbobobobrbsbobobtbubvbwbxbybobobzbAbBbCbDbEbFbGbobsbobobrbobobobobobrbobobobrbnbkaRaRaRaQ
+aQaRaRaRaSaTaUaVaXaYaZbabbbcbdbebfbgbhbibkblblbmblblbmblblbmblblbmblblbmblblaSaTaUaVaXaYaZbabbbcbdbebfbgbhbiblaRaRaRaQ
+aQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+"}
+
+(1,1,2) = {"
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQdJaIaIaIaIaIaIaIaIaIdKaIaIaIaIaIaIaIaIdKaIaIaIaIaIaIaIaIdKaIaIaIaIaIaIaIaIdKaIaIaIaIaIaIaIaIdKaIaIaIaIaIaIaIaIaIdLaQ
+aQaFdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkaGaQ
+aQaFdkcWdIdIdIdIdIdIdIdIdIdIdIdIdIdIdIaOdkcWdIdIdIdIdIdIdIdIdIdIdIdIdIdIdIaOdkcWdIdIdIdIdIdIdIdIdIdIdIdIdIdIdIaOdkaGaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkendpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaKdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdDejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdDejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaLaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaKdkemdpdpdpdpdpdpdpdGdpdpdpdpdpdpdpcvdDemdpdpdpdpdpdpdpdGdpdpdpdpdpdpdpcvdDemdpdpdpdpdpdpdpdGdpdpdpdpdpdpdpbjdkaLaQ
+aQaFdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpcvdkemdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQaFdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpbjdkaGaQ
+aQdEaCeldpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdHdMeldpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdHdMeldpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdHaCdNaQ
+aQdAdBejdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdvdCekdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdvdCekdpdpdpdpdpdpdpdpdpdpdpdpdpdpdpdydAdAaQ
+aQdpdqejdtdtdtdtdtdtdtdtdtdtdtdtdtdtdteqdxerdtdtdtdtdtdtdtdtdtdtdtdtdtdtdteqdxerdtdtdtdtdtdtdtdtdtdtdtdtdtdtdtdydzdzaQ
+aQdtdueQavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavaveRdtdtaQ
+aQedaIeOavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavdsdsdsavavavavavavePdldmaQ
+aQaFaGaRPvauauauauauauawauauauauauauPvaRaRaPdeaxaxaxaxaxaxayaxaxaxaxaxaxdeaRaRaRdPazazazazazazaAazazazazazazuMaRaFaGaQ
+aQaFaGaPagegegegegegegegegegegegegegahaRaRaRakdOdOboboboboboboboboboboboalaRaRaRamehehehehehehesehehehehehehanaPaFaGaQ
+aQaKaGcXagegeIeIeIeIegegegeJeJeJeJegahcXaRcXakdOdOdObobobobobobobobodOdOalbqaRcXameheBeBehehehesesehehehehehancXaFaLaQ
+aQaFaGcXagegeIeMeIeIeKegeLeJeJeNeJegahbqdVcXakdOdOdSdUbobodYbobobobrdOboalcXdVbqameheBeFeheheseseseseheAehehancXaFaGaQ
+aQaFaGcXagegeIeIeIeIeKegeLeJeJeJeJegahcXdTcXakboboebbobodOdQboboboboboboalcXdTcXameheBehehesesesehehehehehehancXaFaGaQ
+aQaFaGcXagegeIeIeIeIegegegeJeJeJeJegahcXaRcXakboboboboboboebboboboboboboalcXaRcXamehehehehesehehehehehehehehancXaFaGaQ
+aQaFaGaPagegegeGeGegeDegeDegeHeHegegahaRaRaRakbobobobobobrbobrboboboboboalaRaRaRameheheheheheAeheAeheheBeBehanaRaFaGaQ
+aQaKaGaRaoegegegegegegegegegegegegegapaRcNaRaqbobodYdUbobobobobodYdUboboaraRcNaRaseheBeBeBeBeBeBeheheBeBeBehataRaFaLaQ
+aQaMaNaRagegegeCeCegeDegeDegeEeEegegahaRaWaRakboboeadUbobrbodSbodWebboboalaRaWaRameheheheBeBeFeheAeheBeBehehanaReoepaQ
+aQdpdqcXagegetetetetegegegeueueueuegahcXaRcXakbodXdYdZbobodYdQboeaboboboalcXaRcXameheheheheheheheheheBehehehanefdpdpaQ
+aQdpdqcXagegetetetetewegexeueueueuegahcXdVcXakbobodWdObobodQdQboboboboboalcXdVcXamehehesesesesesehehehehehehaneedpdpaQ
+aQdndocXagegetevetetewegexeueueyeuegahcXdTcXakbobodRbobobobodUbobobrdOboalcXdTcXamehesezeseheheseseheheAehehaneedndnaQ
+aQeddmcXagegetetetetegegegeueueueuegahcXaRcXakbobodObobobobobobobodQdOdOalbqaRcXamehesesehehehehesesesesehehancXeddmaQ
+aQaKaGaPagegegegegegegegegegegegegegahaRaRaPakbobobodObobobobobobodOdOdOalaRaRaRamehesehehehehehehehesesesehanaPaFaLaQ
+aQaFaGaRPvaaaaaaaaaaaaabaaaaaaaaaaaaPvaPaRaRdeacacacacacacadacacacacacacdeaRaRaPdPaeaeaeaeaeaeafaeaeaeaeaeaeuMaRaFaGaQ
+aQaFaHaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaIaJaGaQ
+aQaFdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkdkaGaQ
+aQaBaCaCaCaCaCaCaCaCaCaDaCaCaCaCaCaCaCaCaDaCaCaCaCaCaCaCaCaDaCaCaCaCaCaCaCaCaDaCaCaCaCaCaCaCaCaDaCaCaCaCaCaCaCaCaCaEaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+"}
